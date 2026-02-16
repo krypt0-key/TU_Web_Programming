@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Background Properties Practice</title>
+  <style>
+    .container {
+      width: 90%; max-width: 600px;
+      margin: 0 auto; padding: 20px;
+      background-color: #f7f7f7;
+    }
+    .box1 {
+      width: 200px; height: 100px;
+      background-color: lightblue;
+    }
+    .box2 {
+      width: 200px; height: 100px;
+      background-image: url('images/cat.jpg');
+    background-repeat: repeat-x;  
+    background-position: center;
+    }
+    .box3 {
+      width: 200px; height: 100px;
+      background-image: url('images/a.jpg'); 
+    background-size: cover; 
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="box1">Task 1: Background Color</div>
+    <div class="box2">Task 2: Background Image with Repeat</div>
+    <div class="box3">Task 3: Background Image with Cover</div>
+  </div>
+</body>
+</html>

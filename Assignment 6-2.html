@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Selector Exercise</title>
+    <style>
+        /* Selector to make all elements with the class .container have a gray background */
+        .container {
+            background-color: gray;
+        }
+
+        /* Selector to make all <p> elements that are direct children of .container green */
+        .container > p {
+            color: green;
+        }
+
+        .container div > p {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>This is the main section paragraph.</h1>
+        <p>This is a normal paragraph.</p>
+        <div>
+            <p>This is a nested paragraph inside a div.</p>
+        </div>
+    </div>
+</body>
+</html>

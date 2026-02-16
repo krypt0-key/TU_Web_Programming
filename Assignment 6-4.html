@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Selector Exercise</title>
+    <style>
+        /* Style for all links that open in a new tab */
+        a[target="_blank"] {
+            font-style: italic;
+             background-color: rgb(8, 174, 19);
+        }
+
+        /* Style for the link that opens in the same tab */
+        a[target="_self"] {
+            font-weight: bold;
+        }
+
+    
+        input[type="password"] {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <a href="https://example.com" target="_blank">External Link</a><br>
+    <a href="https://mysite.com/page" target="_self">Internal Link</a><br>
+    
+    <input type="text" name="contact" placeholder="Enter your contact">
+    <input type="password" name="password" placeholder="Enter your password">
+</body>
+</html>

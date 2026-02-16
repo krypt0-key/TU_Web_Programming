@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Schedule</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+
+        .schedule {
+            display: grid;
+            grid-template-columns: 60px repeat(5, 1fr);
+            grid-template-rows: repeat(6, 60px);
+            gap: 10px;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            background-color: #007BFF;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .time-slot {
+            background-color: #e9ecef;
+            padding: 10px;
+            text-align: center;
+            border: 1px solid #ccc;
+        }
+
+        .class {
+            background-color: #cce5ff;
+            border: 1px solid #007BFF;
+            padding: 10px;
+            text-align: center;
+            border-radius: 5px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="schedule">
+        <div class="header">Time</div>
+        <div class="header">Mon</div>
+        <div class="header">Tues</div>
+        <div class="header">Wed</div>
+        <div class="header">Thurs</div>
+        <div class="header">Fri</div>
+        
+        <div class="time-slot">9:00</div>
+        <div class="class" style="grid-row: 2; grid-column: 2;">Korean Expression 2<br>121 412</div>
+        
+        <div class="time-slot"style="grid-row:3; grid columns: 1;">11:00</div>
+        <div class="class" style="grid-row: 3; grid-column: 2;">Korean Comprehension 2<br>121 410</div>
+        <div class="class" style="grid-row: 2; grid-column: 3;">Network - TCP/IP<br>15F 404</div>
+
+        <div class="time-slot"style="grid-row:4; grid columns: 1;">12:00-13:00</div>
+        <div class="class" style="grid-row: 2; grid-column: 5;">Global Leadership<br>14F 104</div>
+        
+        <div class="time-slot"style="grid-row:5; grid columns: 1;">14:00-17:00</div>
+        <div class="class" style="grid-row: 5; grid-column: 2;">Web Programming<br>15F 409</div>
+        <div class="class" style="grid-row: 5; grid-column: 3;">Language - C<br>121 203</div>
+        <div class="class" style="grid-row: 5; grid-column: 5;">Career Search<br>15F 202</div>
+    </div>
+</body>
+</html>

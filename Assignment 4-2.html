@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+   </head>
+<body>
+
+<div class="container">
+    <h2>Survey Form</h2>
+    <form>
+        <div class="form-group">
+            <label>What is your preferred programming language?</label>
+            <label><input type="radio" name="language" value="HTML"> HTML</label>
+            <label><input type="radio" name="language" value="CSS"> CSS</label>
+            <label><input type="radio" name="language" value="JavaScript"> JavaScript</label>
+        </div>
+
+        <div class="form-group">
+            <label>Which tools have you used before?</label>
+            <label><input type="checkbox" name="tools" value="VS Code"> VS Code</label>
+            <label><input type="checkbox" name="tools" value="Sublime Text"> Sublime Text</label>
+            <label><input type="checkbox" name="tools" value="Notepad++"> Notepad++</label>
+            <label><input type="checkbox" name="tools" value="Atom"> Atom</label>
+        </div>
+
+        <div class="form-group">
+            <label>Your current level:</label>
+            <select name="level">
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Comments or feedback:</label>
+            <textarea name="comments"></textarea>
+        </div>
+
+        <button type="submit">Submit</button>
+    </form> </div>
+</body>
+</html>

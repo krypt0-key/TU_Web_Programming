@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Selector Exercise</title>
+    <style>
+        /*  background color for menu items on hover */
+        .menu li:hover {
+            background-color: lightgray;
+        }
+
+        /* Bold the first item in the menu */
+        .menu li:first-child {
+            font-weight: bold;
+        }
+
+        /* Underline the last item in the menu */
+        .menu li:last-child {
+            text-decoration: underline;
+        }
+
+       
+        .menu li {
+            padding: 8px; 
+            list-style-type: none; /* Remove bullet points */
+            cursor: pointer; /* Change cursor to pointer */
+        }
+    </style>
+</head>
+<body>
+    <ul class="menu">
+        <li>Home</li>
+        <li>About</li>
+        <li>Services</li>
+        <li>Contact</li>
+    </ul>
+</body>
+</html>
